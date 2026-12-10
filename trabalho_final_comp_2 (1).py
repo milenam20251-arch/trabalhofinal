@@ -301,7 +301,6 @@ Quais portos aproveitam pior o tempo de atracação, e o que está associado a e
 # Executa o Streamlit em background
 
 print("⏳ A iniciar o painel interativo...")
-time.sleep(5)
 print("✅ Painel pronto! Carregando logo abaixo:")
 
 # Abre diretamente na interface visual do Colab
