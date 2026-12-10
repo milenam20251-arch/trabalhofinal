@@ -297,7 +297,6 @@ Quais portos aproveitam pior o tempo de atracação, e o que está associado a e
 #         m3.metric("Navios Extras Atendidos", f"+{res_sim['navios_extras']} navios",
 #                   help="Capacidade adicional gerada sem precisar expandir o cais.")
 
-import time
 
 # Executa o Streamlit em background
 
