@@ -13,7 +13,6 @@ Quais portos aproveitam pior o tempo de atracação, e o que está associado a e
 """
 
 # Commented out IPython magic to ensure Python compatibility.
-# %%writefile app.py
 # import streamlit as st
 # import pandas as pd
 # import numpy as np
@@ -299,14 +298,11 @@ Quais portos aproveitam pior o tempo de atracação, e o que está associado a e
 #                   help="Capacidade adicional gerada sem precisar expandir o cais.")
 
 import time
-from google.colab import output
 
 # Executa o Streamlit em background
-get_ipython().system_raw('streamlit run app.py --server.port 8501 --server.headless true --server.enableCORS false --server.enableXsrfProtection false &')
 
 print("⏳ A iniciar o painel interativo...")
 time.sleep(5)
 print("✅ Painel pronto! Carregando logo abaixo:")
 
 # Abre diretamente na interface visual do Colab
-output.serve_kernel_port_as_iframe(8501, height=900)
