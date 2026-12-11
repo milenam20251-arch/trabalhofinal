@@ -12,7 +12,7 @@ Original file is located at
 Quais portos aproveitam pior o tempo de atracação, e o que está associado a essa demora: tipo de carga, época do ano, chuva, vento ou paralisações?
 """
 
-# Commented out IPython magic to ensure Python compatibility.
+ Commented out IPython magic to ensure Python compatibility.
  import streamlit as st
  import pandas as pd
  import numpy as np
@@ -20,7 +20,7 @@ Quais portos aproveitam pior o tempo de atracação, e o que está associado a e
  from abc import ABC, abstractmethod
  
  st.set_page_config(page_title="Porto Parado - ANTAQ", layout="wide")
-# 
+ 
 # # =====================================================================
 # # 1. CARREGAMENTO E LIMPEZA (Encapsulamento)
 # # =====================================================================
